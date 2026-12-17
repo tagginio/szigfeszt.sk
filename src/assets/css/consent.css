@@ -1,0 +1,185 @@
+/* =========================================================
+   Cookie consent — matches SZIG Feszt tokens / buttons
+   ========================================================= */
+
+#szig-consent-root {
+  position: relative;
+  z-index: 900;
+}
+
+.szig-consent-reopen {
+  position: fixed;
+  left: var(--space-md);
+  bottom: var(--space-md);
+  z-index: 900;
+  min-height: 44px;
+  padding: var(--space-xs) var(--space-md);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px color-mix(in oklab, var(--color-night) 35%, transparent);
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+.szig-consent-reopen:hover {
+  background: var(--color-paper-3);
+  border-color: var(--color-ink-2);
+}
+.szig-consent-reopen:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.szig-consent-panel {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 950;
+  padding: var(--space-md);
+  pointer-events: none;
+}
+
+.szig-consent-card {
+  pointer-events: auto;
+  max-width: 42rem;
+  margin-inline: auto;
+  padding: var(--space-lg);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-card);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  box-shadow: 0 16px 48px color-mix(in oklab, var(--color-night) 45%, transparent);
+}
+
+.szig-consent-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.szig-consent-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  font-size: var(--text-lg);
+  letter-spacing: var(--tracking-display);
+  line-height: 1.2;
+}
+
+.szig-consent-close {
+  flex-shrink: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+  padding: var(--space-2xs);
+}
+.szig-consent-close:hover { color: var(--color-ink); }
+.szig-consent-close:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.szig-consent-body {
+  margin: var(--space-sm) 0 0;
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--color-ink-2);
+}
+
+.szig-consent-policy {
+  color: var(--color-accent);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.szig-consent-policy:hover { color: var(--color-accent-hi); }
+
+.szig-consent-cats {
+  margin-top: var(--space-md);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-img);
+  overflow: hidden;
+}
+
+.szig-consent-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--color-rule);
+}
+.szig-consent-row:last-child { border-bottom: 0; }
+
+.szig-consent-row-label {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-sm);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.szig-consent-row-help {
+  margin: var(--space-2xs) 0 0;
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+.szig-consent-switch {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.15rem;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+.szig-consent-switch:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+.szig-consent-switch:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.szig-consent-actions {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--space-xs);
+  margin-top: var(--space-md);
+}
+
+.szig-consent-btn {
+  width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .szig-consent-panel { padding: var(--space-lg); }
+  .szig-consent-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .szig-consent-btn {
+    width: auto;
+    min-width: 10.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .szig-consent-reopen { transition: none; }
+}

@@ -120,6 +120,10 @@ window.I18N = {
 
     "footer.tag": "Gastrofestival mládeže v Králi<br>13. a 14. augusta 2027<br>Kráľ (Sajószentkirály)",
     "footer.rights": "Všetky práva vyhradené.",
+    "footer.cookies": "Nastavenia cookie",
+    "footer.privacy": "Ochrana údajov",
+    "footer.terms": "Obchodné podmienky",
+    "footer.cookiePage": "Cookies",
     "footer.top": "Späť hore",
 
     "lb.close": "Zavrieť",
@@ -241,6 +245,10 @@ window.I18N = {
 
     "footer.tag": "Szentkirály Youth Gastro Festival<br>13 and 14 August 2027<br>Sajószentkirály (Kráľ)",
     "footer.rights": "All rights reserved.",
+    "footer.cookies": "Cookie settings",
+    "footer.privacy": "Privacy",
+    "footer.terms": "Terms",
+    "footer.cookiePage": "Cookies",
     "footer.top": "Back to top",
 
     "lb.close": "Close",

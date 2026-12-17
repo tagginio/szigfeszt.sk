@@ -2,14 +2,20 @@
    SZIG Feszt 2027 – interakciók
    ========================================================= */
 
+/* ---------- Site URLs from build-time site-config.js ---------- */
+const SITE = window.SZIG_SITE || {
+  siteUrl: "https://szigfeszt.sk",
+  ticketUrl: "https://jegyek.szigfeszt.sk"
+};
+
 /* ---------- BEÁLLÍTÁSOK – ezeket nyugodtan módosíthatod ---------- */
 const CONFIG = {
   // A fesztivál kezdete (a visszaszámláló ide számol). +02:00 = nyári idő (CEST)
   EVENT_START: "2027-08-13T00:00:00+02:00",
 
-  // Ide visznek a "Megveszem" gombok.
-  // TAGGIN: set this to your ticket shop / checkout URL. Every "Megveszem" (Buy) button uses it.
-  TICKET_URL: "#jegyek",
+  // Publikus website / ticket URLs — set at Pages build (see config/ + scripts/pages-build.sh).
+  SITE_URL: SITE.siteUrl,
+  TICKET_URL: SITE.ticketUrl,
 
   // Karácsonyi early bird ár euróban (pl. 19). Ha null, az "Akciós ár" felirat látszik.
   EARLY_BIRD_PRICE: null,
@@ -72,7 +78,11 @@ const HU_EXTRA = { "nav.close": "Menü bezárása", "nav.open": "Menü megnyitá
   $$(".lang-switch button").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
 
   /* ---------- Beállítások alkalmazása ---------- */
-  $$(".js-ticket-link").forEach(a => { a.href = CONFIG.TICKET_URL; a.removeAttribute("target"); });
+  $$(".js-ticket-link").forEach(a => {
+    a.href = CONFIG.TICKET_URL;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+  });
 
   function renderEarlyPrice() {
     const el = $(".js-early-price");

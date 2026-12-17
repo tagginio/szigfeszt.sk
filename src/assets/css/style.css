@@ -2,6 +2,7 @@
 
 @import url("./tokens.css");
 @import url("./base.css");
+@import url("./consent.css");
 
 /* =========================================================
    Alap
@@ -500,7 +501,30 @@ button:disabled { opacity: 0.55; cursor: not-allowed; }
   margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule);
   font-size: var(--text-sm); color: var(--color-muted);
 }
-.footer-bottom .to-top { color: var(--color-muted); }
+.footer-legal {
+  margin-top: var(--space-md);
+  justify-content: center;
+}
+.footer-bottom-actions {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md);
+}
+.footer-bottom .to-top,
+.footer-consent {
+  color: var(--color-muted);
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.footer-consent:hover,
+.footer-bottom .to-top:hover { color: var(--color-ink-2); }
+.footer-consent:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
 
 /* =========================================================
    Képnézegető
