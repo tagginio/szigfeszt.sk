@@ -6,12 +6,38 @@
   <title>SZIG Feszt 2027, augusztus 13. és 14., Sajószentkirály</title>
   <meta name="description" content="SZIG Feszt, a Szentkirályi Ifjúsági Gasztrofesztivál: 2027. augusztus 13. és 14., Sajószentkirály (Kráľ). Koncertek, gasztronómia, közösség. Jegyek, fellépők, információk.">
   <meta name="theme-color" content="#120a0e">
+  <link rel="canonical" href="https://szigfeszt.sk/">
   <script src="assets/js/theme.js"></script>
 
+  <!-- Consent Mode v2 defaults BEFORE any tags. GA4 G-E6EBDSE7R5 loads only after consent (consent.js). -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'denied',
+      personalization_storage: 'denied',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', {
+      region: ['SK', 'HU', 'AT', 'CZ', 'PL', 'DE'],
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+  </script>
+
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://szigfeszt.sk/">
   <meta property="og:title" content="SZIG Feszt 2027, augusztus 13. és 14.">
   <meta property="og:description" content="Szentkirályi Ifjúsági Gasztrofesztivál, Sajószentkirály (Kráľ). Jegyek már kaphatók!">
-  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:image" content="https://szigfeszt.sk/assets/img/og-image.jpg">
   <meta property="og:locale" content="hu_HU">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -25,6 +51,7 @@
   <link rel="preload" as="image" href="assets/video/hero-poster.jpg" fetchpriority="high">
   <link rel="preload" as="image" href="assets/img/logo-wordmark.webp">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/legal.css">
 
   <script type="application/ld+json">
   {
@@ -262,8 +289,8 @@
     </section>
 
     <!-- ============ JEGYEK ============ -->
-    <!-- TAGGIN: ticket section. The "Megveszem" buttons (class js-ticket-link) get their link from
-         CONFIG.TICKET_URL in assets/js/main.js. An embedded widget can also go inside this section. -->
+    <!-- TAGGIN: ticket section. "Megveszem" buttons (class js-ticket-link) use CONFIG.TICKET_URL
+         from build-time assets/js/site-config.js (via main.js). -->
     <section class="section tickets" id="jegyek">
       <svg class="deco deco--band deco--tickets-band" aria-hidden="true" focusable="false"><use href="#sym-band"/></svg>
       <svg class="deco deco--side deco--tickets-side" aria-hidden="true" focusable="false"><use href="#sym-side"/></svg>
@@ -515,12 +542,378 @@
         <a href="#galeria" data-i18n="nav.gallery">Galéria</a>
         <a href="#kapcsolat" data-i18n="nav.contact">Kapcsolat</a>
       </nav>
+      <nav class="footer-links footer-legal" aria-label="Jogi">
+        <a href="#legal-privacy" data-legal-open="privacy" data-i18n="footer.privacy">Adatvédelem</a>
+        <a href="#legal-terms" data-legal-open="terms" data-i18n="footer.terms">ÁSZF</a>
+        <a href="#legal-cookies" data-legal-open="cookies" data-i18n="footer.cookiePage">Cookie-k</a>
+      </nav>
     </div>
     <div class="container footer-bottom">
       <p>© <span id="year">2026</span> SZIG Feszt. <span data-i18n="footer.rights">Minden jog fenntartva.</span></p>
-      <a href="#hero" class="to-top" data-i18n="footer.top">Vissza a tetejére</a>
+      <div class="footer-bottom-actions">
+        <button type="button" class="footer-consent" data-consent-open data-i18n="footer.cookies">Cookie-beállítások</button>
+        <a href="#hero" class="to-top" data-i18n="footer.top">Vissza a tetejére</a>
+      </div>
     </div>
   </footer>
+
+
+  <div class="legal-modal" id="legal-modal-privacy" data-legal-modal="privacy" role="dialog" aria-modal="true" aria-labelledby="legal-title-privacy" hidden aria-hidden="true">
+    <div class="legal-modal-dialog">
+      <div class="legal-modal-bar">
+        <h2 id="legal-title-privacy" data-legal-modal-title>Adatvédelem</h2>
+        <button type="button" class="legal-modal-close" aria-label="Bezárás">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="legal-modal-body">
+<section class="legal-lang" data-legal-lang="hu">
+  <p class="legal-kicker">Jogi</p>
+  <h1 data-legal-title>Adatvédelmi tájékoztató</h1>
+  <p class="legal-meta">Utolsó frissítés: 2026. december 17. · A jegyáruház korábbi szövegén alapul, kiegészítve a marketingoldal (szigfeszt.sk) és a SK/EU elvárásokkal.</p>
+
+  <div class="legal-note"><p>Ez a tájékoztató a <strong>szigfeszt.sk</strong> marketingweboldalra és a kapcsolódó jegyvásárlásra (jegyáruház) is vonatkozik. A jegyvásárlás során a Taggin platform is adatfeldolgozóként közreműködik.</p></div>
+
+  <h2>1. Általános rendelkezések</h2>
+  <p>A Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport Polgári Társulás (a továbbiakban: Társulás), mint a SZIG Feszt szervezője és adatkezelője, a fesztiválra és az ahhoz kapcsolódó szolgáltatásokra jegyeket értékesít a szigfeszt.sk oldalon és a kapcsolódó jegyáruházon keresztül, a rendezvényt lebonyolítja, a látogatókat belépteti, és a helyszíni szolgáltatásokhoz hozzáférést biztosít.</p>
+  <p>Jelen tájékoztató célja, hogy átláthatóvá tegye a személyes adatok kezelését a GDPR (2016/679) és a szlovák adatvédelmi szabályok szerint. Az adatkezelés a tisztesség, célhoz kötöttség és adattakarékosság elvein alapul.</p>
+
+  <h2>2. Adatkezelő</h2>
+  <ul>
+    <li><strong>Név:</strong> Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport Polgári Társulás</li>
+    <li><strong>Székhely:</strong> Sajószentkirály / Kráľ 277, 980 45 Kráľ, Szlovákia</li>
+    <li><strong>IČO:</strong> 54410410 · <strong>DIČ:</strong> 2122438615</li>
+    <li><strong>Kapcsolattartó:</strong> Jozef Bolaček</li>
+    <li><strong>E-mail:</strong> <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a></li>
+  </ul>
+  <p>Adatvédelmi tisztviselő (DPO) jelenleg nincs kijelölve; az adatvédelmi megkereséseket a fenti e-mailen fogadjuk.</p>
+
+  <h2>3. Célok és jogalapok</h2>
+  <ul>
+    <li><strong>Jegyvásárlás, szerződés teljesítése, beléptetés</strong> — GDPR 6. cikk (1) b) (szerződés).</li>
+    <li><strong>Számlázás, jogi kötelezettségek</strong> — GDPR 6. cikk (1) c).</li>
+    <li><strong>Marketing e-mailek</strong> — hozzájárulás, GDPR 6. cikk (1) a); bármikor visszavonható.</li>
+    <li><strong>Webanalitika (GA4)</strong> — hozzájárulás a cookie-bannerben (Act 452/2021 §109(8) / RÚ–ÚOOÚ gyakorlat).</li>
+    <li><strong>Weboldal biztonsága, visszaélések megelőzése (Cloudflare)</strong> — jogos érdek, GDPR 6. cikk (1) f), a szükséges mértékben.</li>
+  </ul>
+
+  <h2>4. Kezelt adatok</h2>
+  <ul>
+    <li>vezeték- és keresztnév</li>
+    <li>e-mail cím</li>
+    <li>telefonszám</li>
+    <li>lakcím (ha a vásárláshoz szükséges)</li>
+    <li>rendelés / jegy azonosítók, fizetési státusz (a fizetési szolgáltató kezeli a kártyaadatokat)</li>
+    <li>technikai naplóadatok (IP, böngésző) a biztonsághoz és — hozzájárulás után — az analitikához</li>
+  </ul>
+
+  <h2>5. Megőrzés</h2>
+  <p>A személyes adatokat a célhoz szükséges ideig, marketing / hozzájárulás esetén a visszavonásig, de legfeljebb a hozzájárulástól számított öt évig kezeljük, kivéve ha hosszabb megőrzést jogszabály ír elő (pl. számvitel). A hozzájárulás visszavonása vagy az időtartam lejárta után az adatok anonimizálhatók, és csak statisztikai célra használhatók.</p>
+
+  <h2>6. Címzettek / adatfeldolgozók</h2>
+  <ul>
+    <li><strong>Taggin</strong> (taggin.io) — jegyáruház, beléptetés, platformüzemeltetés</li>
+    <li><strong>Google Ireland / Google LLC</strong> — Google Analytics 4 (<code>G-E6EBDSE7R5</code>), csak analitikai hozzájárulás után</li>
+    <li><strong>Cloudflare</strong> — CDN, DDoS / botvédelem, HTTPS</li>
+    <li>Fizetési szolgáltató(k) — bankkártyás fizetés</li>
+  </ul>
+
+  <h2>7. Nemzetközi adattovábbítás</h2>
+  <p>Egyes szolgáltatók (pl. Google, Cloudflare) az EGT-n kívül is feldolgozhatnak adatokat. Ilyen esetben megfelelő garanciákra (pl. megfelelőségi határozat, standard szerződéses rendelkezések) támaszkodunk a GDPR V. fejezete szerint.</p>
+
+  <h2>8. Cookie-k és hasonló technológiák</h2>
+  <p>A nem szükséges cookie-kat és hasonló tárolást csak az Ön előzetes hozzájárulása után indítjuk. Részletek: <a href="#" data-legal-open="cookies">Cookie tájékoztató</a>. Beállítások bármikor: „Cookie-beállítások” a láblécben.</p>
+
+  <h2>9. Az Ön jogai</h2>
+  <p>Jogosult a hozzáférésre, helyesbítésre, törlésre, korlátozásra, adathordozhatóságra, tiltakozásra, valamint a hozzájárulás visszavonására. Kérelmét a <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a> címen nyújthatja be; igazolást követően jellemzően 5 napon belül, legfeljebb a GDPR szerinti határidőn belül válaszolunk.</p>
+  <p>Panaszt tehet a szlovák felügyeleti hatóságnál: <strong>Úrad na ochranu osobných údajov SR (ÚOOÚ)</strong> — <a href="https://dataprotection.gov.sk/" rel="noopener" target="_blank">dataprotection.gov.sk</a>.</p>
+
+  <h2>10. Adatbiztonság</h2>
+  <p>Az adatokhoz a Társulás meghatalmazott munkatársai, a SZIG Feszt kijelölt szervezői és a szükséges mértékben a platformüzemeltető férhetnek hozzá. Az adatokat védett rendszerekben tároljuk.</p>
+</section>
+<section class="legal-lang" data-legal-lang="sk" hidden>
+  <p class="legal-kicker">Právne</p>
+  <h1 data-legal-title>Informácie o ochrane osobných údajov</h1>
+  <p class="legal-meta">Posledná aktualizácia: 17. december 2026. Vychádza z textu obchodu so vstupenkami, doplnené o marketingový web a požiadavky SK/EÚ.</p>
+  <div class="legal-note"><p>Tieto informácie sa vzťahujú na marketingový web <strong>szigfeszt.sk</strong> a súvisiaci nákup vstupeniek. Pri nákupe vystupuje platforma Taggin ako sprostredkovateľ spracúvania.</p></div>
+  <h2>1. Všeobecné ustanovenia</h2>
+  <p>Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport (ďalej „Združenie“) ako organizátor SZIG Feszt a prevádzkovateľ predáva vstupenky, zabezpečuje vstup a služby na podujatí. Spracúvanie osobných údajov sa riadi GDPR a slovenskými predpismi; dodržiavame zákonnosť, účelové viazanie a minimalizáciu.</p>
+  <h2>2. Prevádzkovateľ</h2>
+  <ul>
+    <li><strong>Názov:</strong> Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport</li>
+    <li><strong>Sídlo:</strong> Kráľ 277, 980 45 Kráľ, Slovensko</li>
+    <li><strong>IČO:</strong> 54410410 · <strong>DIČ:</strong> 2122438615</li>
+    <li><strong>Kontakt:</strong> Jozef Bolaček · <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a></li>
+  </ul>
+  <p>Zodpovedná osoba (DPO) nie je vymenovaná; žiadosti prijímane na uvedenom e-maile.</p>
+  <h2>3. Účely a právne základy</h2>
+  <ul>
+    <li>Kúpa vstupenky / plnenie zmluvy / vstup — čl. 6 ods. 1 písm. b) GDPR</li>
+    <li>Účtovníctvo a zákonné povinnosti — písm. c)</li>
+    <li>Marketingové e-maily — súhlas (písm. a)), odvolateľný kedykoľvek</li>
+    <li>Webová analytika (GA4) — súhlas v cookie lište (zákon 452/2021 §109 ods. 8)</li>
+    <li>Bezpečnosť webu (Cloudflare) — oprávnený záujem (písm. f)), v nevyhnutnom rozsahu</li>
+  </ul>
+  <h2>4. Kategórie údajov</h2>
+  <ul>
+    <li>meno a priezvisko, e-mail, telefón, adresa (ak je potrebná)</li>
+    <li>identifikátory objednávky / vstupenky, stav platby</li>
+    <li>technické údaje (IP, prehliadač) na bezpečnosť a — po súhlase — analytiku</li>
+  </ul>
+  <h2>5. Doba uchovávania</h2>
+  <p>Údaje uchovávame po dobu potrebnú na účel, pri marketingu do odvolania súhlasu, najviac päť rokov od súhlasu, ak zákon neukladá dlhšiu lehotu.</p>
+  <h2>6. Príjemcovia</h2>
+  <ul>
+    <li>Taggin (taggin.io) — obchod so vstupenkami a vstupný systém</li>
+    <li>Google — Analytics 4 (<code>G-E6EBDSE7R5</code>) len po analytickom súhlase</li>
+    <li>Cloudflare — CDN / ochrana</li>
+    <li>Platobný poskytovateľ</li>
+  </ul>
+  <h2>7. Prenosy mimo EHP</h2>
+  <p>Niektorí poskytovatelia môžu spracúvať údaje mimo EHP s primeranými zárukami podľa GDPR kapitoly V.</p>
+  <h2>8. Cookies</h2>
+  <p>Nepotrebné cookies spúšťame až po súhlase. Podrobnosti: <a href="#" data-legal-open="cookies">Informácie o cookies</a>. Nastavenia: tlačidlo v pätičke.</p>
+  <h2>9. Vaše práva</h2>
+  <p>Máte právo na prístup, opravu, výmaz, obmedzenie, prenosnosť, námietku a odvolanie súhlasu cez <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a>. Sťažnosť: <strong>ÚOOÚ SR</strong> — <a href="https://dataprotection.gov.sk/" rel="noopener" target="_blank">dataprotection.gov.sk</a>.</p>
+  <h2>10. Bezpečnosť</h2>
+  <p>Prístup majú oprávnené osoby Združenia, organizátori a v potrebnom rozsahu prevádzkovateľ platformy; údaje sú v chránených systémoch.</p>
+</section>
+<section class="legal-lang" data-legal-lang="en" hidden>
+  <p class="legal-kicker">Legal</p>
+  <h1 data-legal-title>Privacy notice</h1>
+  <p class="legal-meta">Last updated: 17 December 2026. Based on the ticket-shop text, extended for the marketing site and SK/EU expectations.</p>
+  <div class="legal-note"><p>This notice covers the <strong>szigfeszt.sk</strong> marketing website and related ticket purchases. Taggin acts as a processor for the shop/admission platform.</p></div>
+  <h2>1. General</h2>
+  <p>Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport (the Association), organiser of SZIG Feszt and controller, sells tickets, runs admission and on-site services. Processing follows the GDPR and Slovak law: fairness, purpose limitation and data minimisation.</p>
+  <h2>2. Controller</h2>
+  <ul>
+    <li><strong>Name:</strong> Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport</li>
+    <li><strong>Seat:</strong> Kráľ 277, 980 45 Kráľ, Slovakia</li>
+    <li><strong>IČO:</strong> 54410410 · <strong>DIČ:</strong> 2122438615</li>
+    <li><strong>Contact:</strong> Jozef Bolaček · <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a></li>
+  </ul>
+  <p>No DPO is appointed; privacy requests go to the email above.</p>
+  <h2>3. Purposes and legal bases</h2>
+  <ul>
+    <li>Ticket purchase / contract / admission — Art. 6(1)(b) GDPR</li>
+    <li>Accounting / legal duties — Art. 6(1)(c)</li>
+    <li>Marketing email — consent (a), withdrawable anytime</li>
+    <li>Web analytics (GA4) — consent via the cookie banner (Act 452/2021 §109(8))</li>
+    <li>Site security (Cloudflare) — legitimate interests (f), as needed</li>
+  </ul>
+  <h2>4. Data categories</h2>
+  <ul>
+    <li>name, email, phone, address (if required)</li>
+    <li>order / ticket identifiers, payment status</li>
+    <li>technical logs (IP, browser) for security and — after consent — analytics</li>
+  </ul>
+  <h2>5. Retention</h2>
+  <p>Kept as long as needed for the purpose; for marketing until withdrawal, at most five years from consent unless law requires longer.</p>
+  <h2>6. Recipients</h2>
+  <ul>
+    <li>Taggin (taggin.io) — ticket shop and admission</li>
+    <li>Google — Analytics 4 (<code>G-E6EBDSE7R5</code>) only after analytics consent</li>
+    <li>Cloudflare — CDN / protection</li>
+    <li>Payment provider(s)</li>
+  </ul>
+  <h2>7. International transfers</h2>
+  <p>Some providers may process outside the EEA with GDPR Chapter V safeguards.</p>
+  <h2>8. Cookies</h2>
+  <p>Non-essential cookies run only after prior consent. Details: <a href="#" data-legal-open="cookies">Cookie notice</a>. Change anytime via “Cookie settings”.</p>
+  <h2>9. Your rights</h2>
+  <p>Access, rectification, erasure, restriction, portability, objection, withdraw consent via <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a>. Complaint: <strong>ÚOOÚ SR</strong> — <a href="https://dataprotection.gov.sk/" rel="noopener" target="_blank">dataprotection.gov.sk</a>.</p>
+  <h2>10. Security</h2>
+  <p>Access is limited to authorised Association staff, organisers and the platform operator as needed; data is stored in protected systems.</p>
+</section>
+      </div>
+    </div>
+  </div>
+
+  <div class="legal-modal" id="legal-modal-terms" data-legal-modal="terms" role="dialog" aria-modal="true" aria-labelledby="legal-title-terms" hidden aria-hidden="true">
+    <div class="legal-modal-dialog">
+      <div class="legal-modal-bar">
+        <h2 id="legal-title-terms" data-legal-modal-title>ÁSZF</h2>
+        <button type="button" class="legal-modal-close" aria-label="Bezárás">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="legal-modal-body">
+<section class="legal-lang" data-legal-lang="hu">
+  <p class="legal-kicker">Jogi</p>
+  <h1 data-legal-title>Általános szerződési feltételek</h1>
+  <p class="legal-meta">Utolsó frissítés: 2026. december 17. · A jegyáruház feltételein alapul, kiegészítve SK/EU fogyasztóvédelmi elvárásokkal.</p>
+
+  <h2>1. Általános rendelkezések</h2>
+  <p>E feltételek a Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport (Üzemeltető) és a Vásárló jogait és kötelezettségeit határozzák meg a szigfeszt.sk és a kapcsolódó jegyáruház / jegyelővételi rendszeren keresztüli értékesítés során. Irányadó jog: a Szlovák Köztársaság joga. A feltételek a honlapon való közzététellel lépnek hatályba. Egyéb kérdésekben az 513/1991. sz. törvény (Obchodný zákonník) és a fogyasztóvédelmi szabályok az irányadók.</p>
+  <p><strong>Üzemeltető:</strong> Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport · Kráľ 277, 980 45 Kráľ, Szlovákia · IČO 54410410 · DIČ 2122438615 · <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a></p>
+  <p>Vásárló: az a természetes vagy jogi személy, aki elektronikusan rendel. Áru: a honlapon közzétett termék vagy szolgáltatás (jellemzően fesztiváljegy).</p>
+
+  <h2>2. Rendelés és szerződéskötés</h2>
+  <p>A rendelés érvényességéhez a formanyomtatvány valós és teljes kitöltése szükséges. Az Üzemeltető által fogadott, visszaigazolt elektronikus rendelés a vásárlói szerződés létrejöttét jelenti. A rendelés megerősítése után a Vásárlónak legfeljebb három órája van a fizetésre; ezt követően a rendelés megszakítottnak minősülhet. Az Üzemeltető e-mailben igazolja a rendelés tartalmát. Eltérés esetén értesítse az Üzemeltetőt (<a href="mailto:szigfeszt@gmail.com">szigfeszt@gmail.com</a>).</p>
+  <p>Szükséges adatok: azonosítás (név, cím, telefon vagy e-mail), a rendelt áru megnevezése, a rendelési utasítások betartása.</p>
+
+  <h2>3. Rendelés érvénytelenítése</h2>
+  <p>A Vásárló indoklás nélkül érvénytelenítheti a rendelést, amíg az Üzemeltető nem küldött visszaigazolást. Az Üzemeltető érvénytelenítheti a rendelést, ha az áru nem beszerezhető vagy jelentős áreltérés merül fel; erről értesíti a Vásárlót. Már kifizetett összeg esetén a visszatérítés 15 napon belül történik.</p>
+
+  <h2>4. Árak és fizetés</h2>
+  <p>Az árak a honlapon jelennek meg, euróban. Az Üzemeltető fenntartja az árváltoztatás jogát; a változás a közzététellel hatályos, a már megrendelt, át nem vett árura nem vonatkozik. Nyilvánvalóan hibás ár esetén (pl. 0 €) az Üzemeltető nem köteles azon az áron teljesíteni. Bankkártyás fizetés esetén a Vásárló előre fizet.</p>
+
+  <h2>5. Elállás, visszatérítés, dátumhoz kötött jegyek</h2>
+  <div class="legal-note">
+    <p><strong>Fontos (SK/EU):</strong> A meghatározott időpontra szóló szabadidős / rendezvényjegyekre a 14 napos indokolás nélküli elállási jog gyakran <em>nem</em> alkalmazandó (fogyasztói irányelv / SK fogyasztóvédelmi szabályok — pl. CRD Art. 16(l) jellegű kivétel). Ha az Ön jegyére a törvényes elállás nem vonatkozik, ezt a vásárlás előtt egyértelműen jelezzük.</p>
+  </div>
+  <p>Az Üzemeltető szerződéses gyakorlata szerint: a Vásárló elállhat a vásárlástól annak teljesítésétől számított 14 napon belül, amennyiben az online jegy még nem került felhasználásra vagy átruházásra. A már felhasznált (pl. karszalagra váltott) jegy árát nem térítjük. Fel nem használt jegy átruházható; felhasznált nem.</p>
+  <p>Ha a rendezvény nem vis maior miatt elmarad vagy meghiúsul, a megvásárolt jegyek árát 14 napon belül visszatérítjük. Átszervezés / időpontváltozás esetén az Üzemeltető tájékoztatja a Vásárlókat a lehetőségekről (részvétel az új időponton vagy visszatérítés a közzétett szabályok szerint).</p>
+
+  <h2>6. Panasz, kapcsolattartás</h2>
+  <p>Panasz és kapcsolattartás: <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a>, illetve a honlap Kapcsolat szekciója. Fogyasztói vita esetén a szlovák fogyasztóvédelmi hatóság (SOI) és a bíróságok illetékessége is irányadó lehet.</p>
+
+  <h2>7. Záró rendelkezések</h2>
+  <p>Az Üzemeltető nem felel a Vásárló hibás internetkapcsolatából eredő károkért. A honlapon közölt információk előzetes értesítés nélkül változhatnak. A feltételek módosításai a honlapon való közzététellel hatályosulnak. A rendelés elküldésével a Vásárló elfogadja e feltételeket és az <a href="#" data-legal-open="privacy">adatvédelmi tájékoztatót</a>.</p>
+</section>
+<section class="legal-lang" data-legal-lang="sk" hidden>
+  <p class="legal-kicker">Právne</p>
+  <h1 data-legal-title>Všeobecné obchodné podmienky</h1>
+  <p class="legal-meta">Posledná aktualizácia: 17. december 2026.</p>
+  <h2>1. Všeobecné ustanovenia</h2>
+  <p>Tieto podmienky upravujú vzťah medzi Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport (Prevádzkovateľ) a Kupujúcim pri predaji cez szigfeszt.sk a súvisiaci obchod so vstupenkami. Rozhodné právo: Slovenská republika. <strong>Prevádzkovateľ:</strong> Kráľ 277, 980 45 Kráľ · IČO 54410410 · DIČ 2122438615 · <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a>.</p>
+  <h2>2. Objednávka</h2>
+  <p>Platná objednávka vyžaduje úplné a pravdivé údaje. Potvrdená elektronická objednávka zakladá kúpnu zmluvu. Po potvrdení má Kupujúci najviac tri hodiny na úhradu. Prevádzkovateľ potvrdí obsah e-mailom; pri rozdieloch kontaktujte <a href="mailto:szigfeszt@gmail.com">szigfeszt@gmail.com</a>.</p>
+  <h2>3. Zrušenie objednávky</h2>
+  <p>Kupujúci môže zrušiť objednávku bez udania dôvodu, kým Prevádzkovateľ neodoslal potvrdenie. Prevádzkovateľ môže zrušiť objednávku pri nedostupnosti tovaru alebo výraznom cenovom rozdiele; už zaplatenú sumu vráti do 15 dní.</p>
+  <h2>4. Ceny a platba</h2>
+  <p>Ceny sú v eurách na webe. Zmena cien platí od zverejnenia a nevzťahuje sa na už objednaný, neprevzatý tovar. Pri zjavne chybnej cene nie je Prevádzkovateľ povinný dodať za ňu. Platba kartou je vopred.</p>
+  <h2>5. Odstúpenie a vstupenky na termín</h2>
+  <div class="legal-note"><p><strong>Dôležité (SK/EÚ):</strong> Pri vstupenkách na voľnočasové podujatie s pevným dátumom sa 14-dňové odstúpenie bez dôvodu často <em>neuplatní</em>. Ak sa zákonné odstúpenie nevzťahuje, uvedieme to pred kúpou.</p></div>
+  <p>Zmluvná prax Prevádzkovateľa: odstúpenie do 14 dní od plnenia, ak online vstupenka nebola použitá ani prevedená. Použitá vstupenka sa nevracia. Ak sa podujatie neuskutoční bez dôvodov vis maior, vrátime cenu do 14 dní.</p>
+  <h2>6. Reklamácie</h2>
+  <p>Kontakt: <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a>. Spotrebiteľské spory: SOI / súdy SR.</p>
+  <h2>7. Záverečné ustanovenia</h2>
+  <p>Odoslaním objednávky Kupujúci potvrdzuje tieto podmienky a <a href="#" data-legal-open="privacy">ochranu osobných údajov</a>.</p>
+</section>
+<section class="legal-lang" data-legal-lang="en" hidden>
+  <p class="legal-kicker">Legal</p>
+  <h1 data-legal-title>Terms of service</h1>
+  <p class="legal-meta">Last updated: 17 December 2026.</p>
+  <h2>1. General</h2>
+  <p>These terms govern Coetus Iuvenum pro Omnibus / Mindenkiért Ifjúsági Csoport (Operator) and the Customer for sales via szigfeszt.sk and the related ticket shop. Governing law: Slovakia. Seat: Kráľ 277, 980 45 Kráľ · IČO 54410410 · DIČ 2122438615 · <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a>.</p>
+  <h2>2. Orders</h2>
+  <p>Orders require complete, accurate data. A confirmed electronic order forms the contract. After confirmation the Customer has up to three hours to pay. The Operator emails an order confirmation; report mismatches to <a href="mailto:szigfeszt@gmail.com">szigfeszt@gmail.com</a>.</p>
+  <h2>3. Cancellation of an order</h2>
+  <p>The Customer may cancel before confirmation. The Operator may cancel if the item is unavailable or the price is clearly wrong; paid amounts are refunded within 15 days.</p>
+  <h2>4. Prices and payment</h2>
+  <p>Prices are in EUR on the site. Card payments are prepaid. Obviously erroneous prices need not be honoured.</p>
+  <h2>5. Withdrawal and dated tickets</h2>
+  <div class="legal-note"><p><strong>Important (SK/EU):</strong> For leisure/event tickets with a fixed date, the 14-day no-reason withdrawal often <em>does not</em> apply. Where statutory withdrawal is excluded, we state that before purchase.</p></div>
+  <p>Operator practice: withdrawal within 14 days of performance if the online ticket was not used or transferred. Used tickets are non-refundable. If the event is cancelled other than for force majeure, ticket prices are refunded within 14 days.</p>
+  <h2>6. Complaints</h2>
+  <p>Contact <a href="mailto:mindenkiert.ics@gmail.com">mindenkiert.ics@gmail.com</a>. Consumer disputes may involve SOI / Slovak courts.</p>
+  <h2>7. Final provisions</h2>
+  <p>By submitting an order the Customer accepts these terms and the <a href="#" data-legal-open="privacy">privacy notice</a>.</p>
+</section>
+      </div>
+    </div>
+  </div>
+
+  <div class="legal-modal" id="legal-modal-cookies" data-legal-modal="cookies" role="dialog" aria-modal="true" aria-labelledby="legal-title-cookies" hidden aria-hidden="true">
+    <div class="legal-modal-dialog">
+      <div class="legal-modal-bar">
+        <h2 id="legal-title-cookies" data-legal-modal-title>Cookie-k</h2>
+        <button type="button" class="legal-modal-close" aria-label="Bezárás">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="legal-modal-body">
+<section class="legal-lang" data-legal-lang="hu">
+  <p class="legal-kicker">Jogi</p>
+  <h1 data-legal-title>Cookie tájékoztató</h1>
+  <p class="legal-meta">Utolsó frissítés: 2026. december 17. · Szlovák Act 452/2021 §109(8) és a RÚ / ÚOOÚ cookie-gyakorlat szerint a nem szükséges tárolás előtt előzetes hozzájárulás kell.</p>
+
+  <p>A szigfeszt.sk cookie-kat és hasonló technológiákat (localStorage) használ. A szükséges elemek a honlap működéséhez kellenek. Az analitikai eszközök csak az Ön hozzájárulása után indulnak. Beállítások: <button type="button" class="footer-consent" data-consent-open style="display:inline;padding:0;border:0;background:none;color:var(--color-accent);font-weight:700;text-decoration:underline;cursor:pointer">Cookie-beállítások</button>.</p>
+
+  <h2>Kategóriák</h2>
+  <ul>
+    <li><strong>Szükséges</strong> — megjelenés, biztonság, a hozzájárulás rögzítése. Nem kapcsolható ki.</li>
+    <li><strong>Analitikai</strong> — Google Analytics 4 (<code>G-E6EBDSE7R5</code>). Csak hozzájárulás után.</li>
+  </ul>
+
+  <h2>Cookie / tárolás táblázat</h2>
+  <div class="legal-table-wrap">
+    <table class="legal-table">
+      <thead>
+        <tr><th>Név</th><th>Szolgáltató</th><th>Cél</th><th>Időtartam</th><th>Típus</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>taggin_cookie_consent_v1:szigfeszt-website</td><td>szigfeszt.sk</td><td>Hozzájárulás rögzítése</td><td>180 nap</td><td>Szükséges (localStorage + jelzőcookie)</td></tr>
+        <tr><td>szig-lang</td><td>szigfeszt.sk</td><td>Nyelvválasztás</td><td>helyi tárolás</td><td>Szükséges / funkcionális</td></tr>
+        <tr><td>szig-theme</td><td>szigfeszt.sk</td><td>Világos/sötét téma</td><td>helyi tárolás</td><td>Szükséges / funkcionális</td></tr>
+        <tr><td>_ga, _ga_*</td><td>Google</td><td>GA4 mérés</td><td>akár 2 év</td><td>Analitikai (hozzájárulás)</td></tr>
+        <tr><td>Cloudflare (__cf_bm stb.)</td><td>Cloudflare</td><td>Biztonság / botvédelem</td><td>rövid / munkamenet</td><td>Szükséges (biztonság)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Google Analytics 4</h2>
+  <p>Azonosító: <code>G-E6EBDSE7R5</code>. Jogalap: hozzájárulás. Consent Mode: alapból megtagadva; a gtag csak analitikai hozzájárulás után töltődik. Cookie domain: host-only (<code>cookie_domain: none</code>). Elutasítás / visszavonás után töröljük a _ga* cookie-kat, amennyire a böngésző engedi.</p>
+
+  <h2>Visszavonás</h2>
+  <p>A hozzájárulás ugyanolyan könnyen visszavonható, mint ahogy megadták: „Cookie-beállítások” → Elutasítás / mentés. Lásd még az <a href="#" data-legal-open="privacy">adatvédelmi tájékoztatót</a>.</p>
+</section>
+<section class="legal-lang" data-legal-lang="sk" hidden>
+  <p class="legal-kicker">Právne</p>
+  <h1 data-legal-title>Informácie o cookies</h1>
+  <p class="legal-meta">Posledná aktualizácia: 17. december 2026. Podľa zákona 452/2021 §109 ods. 8 je pred nepotrebným ukladaním potrebný predchádzajúci súhlas.</p>
+  <p>Web szigfeszt.sk používa cookies a podobné technológie. Analytika beží až po súhlase. Nastavenia: <button type="button" class="footer-consent" data-consent-open style="display:inline;padding:0;border:0;background:none;color:var(--color-accent);font-weight:700;text-decoration:underline;cursor:pointer">Nastavenia cookie</button>.</p>
+  <h2>Kategórie</h2>
+  <ul>
+    <li><strong>Nevyhnutné</strong> — fungovanie, bezpečnosť, záznam súhlasu.</li>
+    <li><strong>Analytické</strong> — Google Analytics 4 (<code>G-E6EBDSE7R5</code>).</li>
+  </ul>
+  <h2>Tabuľka</h2>
+  <div class="legal-table-wrap">
+    <table class="legal-table">
+      <thead><tr><th>Názov</th><th>Poskytovateľ</th><th>Účel</th><th>Doba</th><th>Typ</th></tr></thead>
+      <tbody>
+        <tr><td>taggin_cookie_consent_v1:szigfeszt-website</td><td>szigfeszt.sk</td><td>Záznam súhlasu</td><td>180 dní</td><td>Nevyhnutné</td></tr>
+        <tr><td>szig-lang</td><td>szigfeszt.sk</td><td>Jazyk</td><td>localStorage</td><td>Nevyhnutné</td></tr>
+        <tr><td>_ga, _ga_*</td><td>Google</td><td>GA4</td><td>až 2 roky</td><td>Analytické</td></tr>
+        <tr><td>Cloudflare</td><td>Cloudflare</td><td>Bezpečnosť</td><td>krátka</td><td>Nevyhnutné</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Odvolanie</h2>
+  <p>Súhlas odvoláte rovnako ľahko ako ste ho udelili cez Nastavenia cookie. Viac: <a href="#" data-legal-open="privacy">ochrana údajov</a>.</p>
+</section>
+<section class="legal-lang" data-legal-lang="en" hidden>
+  <p class="legal-kicker">Legal</p>
+  <h1 data-legal-title>Cookie notice</h1>
+  <p class="legal-meta">Last updated: 17 December 2026. Under Slovak Act 452/2021 §109(8), non-essential storage needs prior consent.</p>
+  <p>szigfeszt.sk uses cookies and similar tech. Analytics starts only after consent. Manage via <button type="button" class="footer-consent" data-consent-open style="display:inline;padding:0;border:0;background:none;color:var(--color-accent);font-weight:700;text-decoration:underline;cursor:pointer">Cookie settings</button>.</p>
+  <h2>Categories</h2>
+  <ul>
+    <li><strong>Necessary</strong> — site operation, security, consent record.</li>
+    <li><strong>Analytics</strong> — Google Analytics 4 (<code>G-E6EBDSE7R5</code>).</li>
+  </ul>
+  <h2>Table</h2>
+  <div class="legal-table-wrap">
+    <table class="legal-table">
+      <thead><tr><th>Name</th><th>Provider</th><th>Purpose</th><th>Duration</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>taggin_cookie_consent_v1:szigfeszt-website</td><td>szigfeszt.sk</td><td>Consent record</td><td>180 days</td><td>Necessary</td></tr>
+        <tr><td>szig-lang</td><td>szigfeszt.sk</td><td>Language</td><td>localStorage</td><td>Necessary</td></tr>
+        <tr><td>_ga, _ga_*</td><td>Google</td><td>GA4</td><td>up to 2 years</td><td>Analytics</td></tr>
+        <tr><td>Cloudflare</td><td>Cloudflare</td><td>Security</td><td>short</td><td>Necessary</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Withdraw</h2>
+  <p>Withdraw as easily as you gave consent via Cookie settings. See also the <a href="#" data-legal-open="privacy">privacy notice</a>.</p>
+</section>
+      </div>
+    </div>
+  </div>
+
+  <div id="szig-consent-root"></div>
 
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Képnézegető" hidden>
@@ -539,7 +932,10 @@
     </button>
   </div>
 
+  <script src="assets/js/site-config.js"></script>
   <script src="assets/js/i18n.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/legal-modals.js"></script>
+  <script src="assets/js/consent.js"></script>
 </body>
 </html>

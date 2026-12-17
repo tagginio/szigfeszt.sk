@@ -1,0 +1,30 @@
+---
+description: src/ is the Cloudflare Pages publish root — public frontend only
+alwaysApply: true
+---
+
+# `src/` is public-only
+
+`src/` is the **Cloudflare Pages publish directory**. Everything in it is deployed to the public internet (prod: `szigfeszt.sk`, staging: `website-staging.szigfeszt.sk`).
+
+## Allowed in `src/`
+
+- Public HTML, CSS, JS, images, fonts, video, favicons
+- Public `_headers` (written by `scripts/select-headers.sh` at build time)
+- Public, non-secret site config that is safe to ship to browsers
+
+## Forbidden in `src/` (never create, move, or ship these here)
+
+- Secrets, API keys, tokens, credentials, `.env*`, private keys
+- Internal docs, audits, plans, notes, credentials dumps
+- Non-public drafts, back-office tools, admin UIs
+- Server-only / partner-backend code
+- Anything that must not be world-readable
+
+## Where non-public material goes
+
+Keep non-public material **outside** `src/` (repo root docs, `headers/` sources, `scripts/`, `.cursor/`, etc.). Do not add a second publish root that bypasses this rule.
+
+## When editing
+
+If a change would put non-public content under `src/`, stop and place it elsewhere. Prefer updating `headers/production` / `headers/staging` over hand-editing `src/_headers` (that file is generated on Pages build).
